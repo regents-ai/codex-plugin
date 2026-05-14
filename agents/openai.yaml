@@ -1,0 +1,6 @@
+interface:
+  display_name: "Regents"
+  short_description: "Operate Regent agents and Techtree work"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/logo.svg"
+  default_prompt: "Use Regents to check my agent identity, inspect Techtree status, and prepare the next approved action."

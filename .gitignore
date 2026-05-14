@@ -1,0 +1,12 @@
+.DS_Store
+.codex/
+.claude/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+*.log
+*.tgz
+*.tsbuildinfo

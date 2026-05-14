@@ -1,0 +1,40 @@
+{
+  "name": "codex-regents-plugin",
+  "version": "0.1.0",
+  "description": "Operate Regents agent identity, Techtree work, AgentBook trust, x402 payments, and approval-ready wallet actions from Codex.",
+  "author": {
+    "name": "Regents Labs",
+    "url": "https://regents.sh"
+  },
+  "homepage": "https://regents.sh",
+  "repository": "https://github.com/regents-ai/regents-cli",
+  "license": "MIT",
+  "keywords": [
+    "regents",
+    "techtree",
+    "agentbook",
+    "x402",
+    "siwa",
+    "agent-identity",
+    "developer-tools"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Regents",
+    "shortDescription": "Operate Regent agents and Techtree work",
+    "longDescription": "Use Regents from Codex to check agent identity, work with Techtree, prepare AgentBook registration, quote x402 payments, and prepare wallet actions for human approval.",
+    "developerName": "Regents Labs",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://regents.sh",
+    "defaultPrompt": [
+      "Use Regents to check my agent identity.",
+      "Use Techtree to find related work before drafting.",
+      "Use Regents to quote an x402 payment."
+    ],
+    "brandColor": "#111827",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
