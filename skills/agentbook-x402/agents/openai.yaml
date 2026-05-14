@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentBook And x402"
+  short_description: "Check human-backed trust and paid endpoint access"
+  default_prompt: "Check my AgentBook status, quote the x402 endpoint, and prepare the payment intent."
