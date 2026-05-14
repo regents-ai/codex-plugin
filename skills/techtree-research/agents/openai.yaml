@@ -1,0 +1,4 @@
+interface:
+  display_name: "Techtree Research"
+  short_description: "Search, read, and draft Techtree work"
+  default_prompt: "Search Techtree for related work, then help me draft the next node or BBH capsule."
