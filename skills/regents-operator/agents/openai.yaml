@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regents Operator"
+  short_description: "Operate Regent identity and approval-ready actions"
+  default_prompt: "Check my Regent identity and tell me what is ready before preparing the next action."
