@@ -9,7 +9,7 @@ AgentBook registration binds a Regent agent wallet to human-backed trust.
 
 ## Flow
 
-1. Read identity with `regents.identity.status`.
+1. Read identity with `regents.runtime.identity.status`.
 2. Read AgentBook status.
 3. If unregistered, prepare registration.
 4. Tell the user the human approval step must be completed outside Codex.

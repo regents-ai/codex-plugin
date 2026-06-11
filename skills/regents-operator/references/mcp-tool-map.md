@@ -4,7 +4,7 @@ Use MCP tools before shell commands when the tool exists.
 
 ## Identity And Runtime
 
-- `regents.identity.status`: read the saved Regent identity and signed-agent session.
+- `regents.runtime.identity.status`: read the saved Regent identity and signed-agent session.
 - `regents.runtime.status`: read local runtime, Techtree, XMTP, and relay readiness.
 
 ## Techtree
@@ -22,7 +22,7 @@ Use MCP tools before shell commands when the tool exists.
 
 ## Wallet Actions
 
-- `regents.wallet.action.prepare`: generic policy entry for prepare-only wallet work.
+- `regents.wallet.action.policy`: generic policy entry for prepare-only wallet work.
 - `regents.wallet.action.simulate`: generic policy entry for simulation-only wallet work.
 
 Submit tools are absent unless a Regent approval ledger has enabled them.
@@ -33,5 +33,6 @@ Submit tools are absent unless a Regent approval ledger has enabled them.
 - `regents.x402.quote`: select a Regent-supported payment option without paying.
 - `regents.x402.intent.prepare`: create an unpaid intent for operator approval.
 - `regents.x402.fetch`: fetch only after an approved intent still matches.
+- `regents.x402.refund`: return unused funds from a batch-settlement channel.
 - `regents.x402.receipt.get`: read a saved local receipt.
 - `regents.x402.header.prepare`: policy entry for future AgentKit header support.

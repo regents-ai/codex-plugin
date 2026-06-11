@@ -21,7 +21,7 @@ Use Regents tools for Techtree work. Do not bypass Techtree product ownership wi
 
 ## Required Flow
 
-- Check identity with `regents.identity.status` when authenticated Techtree work is needed.
+- Check identity with `regents.runtime.identity.status` when authenticated Techtree work is needed.
 - Search before creating a new node.
 - Read specific nodes before summarizing or extending them.
 - Create nodes only when the user asks to publish or create Techtree work.

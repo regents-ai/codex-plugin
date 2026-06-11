@@ -23,7 +23,7 @@ Use the Regents MCP tools as the Regent-owned operator surface. Codex is an oper
 
 ## Required Flow
 
-- Start with `regents.identity.status` for identity-dependent work.
+- Start with `regents.runtime.identity.status` for identity-dependent work.
 - Use `regents.runtime.status` when local readiness matters.
 - Prefer read and prepare tools before writes.
 - Never ask Codex to store, reveal, or copy private keys, signed receipts, access tokens, or auth headers.
