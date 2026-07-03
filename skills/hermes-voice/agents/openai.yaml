@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hermes Local Voice"
+  short_description: "Two-way gpt-realtime-2 voice for local Hermes"
+  default_prompt: "Help me start local Hermes voice with regents voice serve and pair the Regents app."

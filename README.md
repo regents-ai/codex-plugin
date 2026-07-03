@@ -7,6 +7,7 @@ Codex plugin for Regents.
 - `regents-operator`: identity, runtime, wallet-action preparation, and approval rules.
 - `techtree-research`: Techtree search, node creation, and BBH draft workflows.
 - `agentbook-x402`: AgentBook trust checks and Regent-owned x402 payment flow.
+- `hermes-voice`: run two-way `gpt-realtime-2` voice for a local Hermes with `regents voice serve`, configure the OpenAI key via env-indirection, and pair the Regents app by scanning the QR the CLI prints.
 - `.mcp.json`: local MCP server config that starts `@regentslabs/cli`.
 - `agents/openai.yaml`: install-surface metadata following the same shape used by the HeyGen plugin example.
 

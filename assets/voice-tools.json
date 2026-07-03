@@ -1,0 +1,50 @@
+[
+  {
+    "name": "hermes_turn",
+    "owner": "hermes",
+    "description": "Start hosted Hermes work.",
+    "requires_approval": false
+  },
+  {
+    "name": "hermes_steer",
+    "owner": "hermes",
+    "description": "Send guidance to active Hermes work.",
+    "requires_approval": false
+  },
+  {
+    "name": "hermes_cancel",
+    "owner": "hermes",
+    "description": "Stop active Hermes work.",
+    "requires_approval": false
+  },
+  {
+    "name": "hermes_status",
+    "owner": "hermes",
+    "description": "Read hosted Hermes voice status.",
+    "requires_approval": false
+  },
+  {
+    "name": "wait_for_user",
+    "owner": "hermes",
+    "description": "Pause hosted work until the user responds.",
+    "requires_approval": false
+  },
+  {
+    "name": "ios_status",
+    "owner": "ios",
+    "description": "Read local phone voice status.",
+    "requires_approval": false
+  },
+  {
+    "name": "ios_approval_request",
+    "owner": "ios",
+    "description": "Ask the phone owner to approve a sensitive action.",
+    "requires_approval": true
+  },
+  {
+    "name": "ios_tool_result",
+    "owner": "ios",
+    "description": "Return a phone-owned voice action result.",
+    "requires_approval": false
+  }
+]
